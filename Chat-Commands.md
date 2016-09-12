@@ -37,7 +37,7 @@ Note: Some of these may be restricted to faction bosses or admins.
     <string:message>`
 * `gag - Prevent a player from talking in voice
     <player:target>`
-* `help - Prints a help log to your screen
+* `help - Prints a help log to your console`
 * `kick - Kick a player
     <player:target> <string:reason>`
 * `pm or msg - Sends a message to a player
