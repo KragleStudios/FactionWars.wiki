@@ -2,16 +2,16 @@ Below are a list of all available chat commands.
 These can be accessed by: !cmd <params> in chat or, fw_cmd <params> in client console.
 Note: Some of these may be restricted to faction bosses or admins.
 
-* / or all or occ - Sends a message out of character to all players on the server
-    <string:message>
-* 911 - Sends a 911 prompt to all available police
-    <string:message>
-* @ - Sends a message to online admins
-    <string:message>
-* admin or a - Sends a message as an admin
-    <string:message>
-* ban - Ban a player
-    <player:target> <string:reason> <number:time>
+* `/ or all or occ - Sends a message out of character to all players on the server
+    <string:message>`
+* `911 - Sends a 911 prompt to all available police
+    <string:message>`
+* `@ - Sends a message to online admins
+    <string:message>`
+* `admin or a - Sends a message as an admin
+    <string:message>`
+* `ban - Ban a player
+    <player:target> <string:reason> <number:time>`
 * broadcast or br - Sends a message to your faction as the boss
     <string:message>
 * cvar - Set a cvar on the server
