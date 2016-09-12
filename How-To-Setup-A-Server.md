@@ -27,3 +27,10 @@ The following tables will be created on the database:
 * `steamid VARCHAR` - the SteamID of the player
 * `money INTEGER` - the money of the player
 * `data BLOB` - random data
+
+## Custom Configurations
+Mostly everything in Faction Wars is configurable. See 
+* kragle/gamemode/_config_cl.lua for client based configurations
+* kragle/gamemode/_config_sh.lua for shared configurations
+* kragle/gamemode/_config_sv.lua for server based configurations
+It is very straightforward.
