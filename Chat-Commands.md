@@ -44,9 +44,9 @@ Note: Some of these may be restricted to faction bosses or admins.
     <player:receiver> <string:message>`
 * `mute - Prevent a player from talking in chat
     <player:target>`
-* `quote - 
-* `radio or r - Toggles the player's group chat radio
-* `removefactionbase or removebase - Removes the base set to a zone you are in
+* `quote - sh`
+* `radio or r - Toggles the player's group chat radio`
+* `removefactionbase or removebase - Removes the base set to a zone you are in`
 * `reply - Send a pm back to your latest PM conversation
     <string:message>`
 * `setagenda - Sets the agenda for a faction
