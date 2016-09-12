@@ -30,9 +30,7 @@ The following tables will be created on the database:
 
 ## Custom Configurations
 Mostly everything in Faction Wars is configurable. See 
-* kragle/gamemode/_config_cl.lua for client based configurations
-* kragle/gamemode/_config_sh.lua for shared configurations
-* kragle/gamemode/_config_sv.lua for server based configurations
+* kragle/gamemode/custom_things/ for all the configurable files.
 It is very straightforward.
 
 ## Want More?
