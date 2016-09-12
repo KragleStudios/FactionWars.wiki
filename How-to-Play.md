@@ -28,5 +28,10 @@ If you are an admin, in here will be found various server cvars and a player lis
 The cvars are self explanatory, and updating one will change it.
 
 ## Network System
+When you spawn items, most of them will require some sort of input and give out some sort of output. This is where our advanced network system comes into play. Basically, each network system has a radius of 500 units from the supplier. So just put things near each other. See the Items page for a description on what each item requires or gives out. 
+
 ## Zone Capturing
+Each zone can either be captured, or non captured. The non captured zones can be either a protected zone, a faction base, or just a non capturable zone. When capturing a zone, simply walk into the zone and it will begin to capture it if you have the most players there! When ever a zone is being contested, a notification will appear on the notification panel saying what faction is contesting it. While your faction is in control of a zone you will get paid for it. This amount is configurable by the server owner. 
+
 ## Factions
+Factions are the essential way for playing this gamemode. Work and communicate with your faction to battle other factions to take control of the map.
