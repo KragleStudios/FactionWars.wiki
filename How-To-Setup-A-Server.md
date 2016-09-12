@@ -34,3 +34,6 @@ Mostly everything in Faction Wars is configurable. See
 * kragle/gamemode/_config_sh.lua for shared configurations
 * kragle/gamemode/_config_sv.lua for server based configurations
 It is very straightforward.
+
+## Want More?
+See [extensions](https://github.com/KragleStudios/Extensions) for officially supported extensions.
