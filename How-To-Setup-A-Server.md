@@ -23,7 +23,7 @@ You will need to the host, database name, username, password, and your selected 
 4. Restart your server.
 
 The following tables will be created on the database: 
-`id INTEGER` - the row id 
-`steamid VARCHAR` - the SteamID of the player
-`money INTEGER` - the money of the player
-`data BLOB` - random data
+* `id INTEGER` - the row id 
+* `steamid VARCHAR` - the SteamID of the player
+* `money INTEGER` - the money of the player
+* `data BLOB` - random data
