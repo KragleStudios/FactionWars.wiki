@@ -20,7 +20,7 @@ Note: Some of these may be restricted to faction bosses or admins.
     <string:string_to_search>`
 * `factiondemote or demote - Vote to demote a user
     <player:target>`
-* `drop - Drop your weapon
+* `drop - Drop your weapon`
 * `dropmoney - Drops some money in front of you
     <number:money>`
 * `fac or faction or team - Sends a message to all players in your faction
