@@ -1,1 +1,3 @@
-Welcome to the kragle wiki!
+Welcome to the Faction Wars wiki!
+
+Faction Wars is a combat oriented roleplay gamemode that pits factions against one another in a battle for territory and resources. Each server offers a set of factions that players can choose to align themselves with. Once aligned with a faction you can work with your team mates to launch wars, capture land, and construct illegal enterprises using our advanced resource system providing electricity, money printers, drugs, weapons, and more. Best of all it's open source! This gamemode will be available to anyone interested in hosting a server.
