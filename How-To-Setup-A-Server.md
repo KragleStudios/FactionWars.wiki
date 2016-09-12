@@ -9,7 +9,7 @@ Download the following addons and put them in your addons folder:
 * [stylish](https://github.com/GMFactionWars/stylish) - used for the UI in Faction Wars
 * [ra](https://github.com/GMFactionWars/ra) - used for general purposes in Faction Wars
 * [netdoc](https://github.com/GMFactionWars/netdoc) - used for most of the networking in Faction Wars
-* [ezdb](https://github.com/GMFactionWars/ezdb) - if you want to use mysql, tmysql, or sqlite, use this. See here for setup.
+* [ezdb](https://github.com/GMFactionWars/ezdb) - if you want to use mysql, tmysql, or sqlite, use this. See [here](https://github.com/KragleStudios/gmFactionWars/wiki/How-To-Setup-A-Server#setting-up-mysql) for setup.
 
 Change the gamemode to kragle and set your map, and you are ready to go!
 
