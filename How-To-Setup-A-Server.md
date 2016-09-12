@@ -17,11 +17,10 @@ Change the gamemode to kragle and set your map, and you are ready to go!
 To enable MySQL you need an active MySQL server.
 You will need to the host, database name, username, password, and your selected module insalled(tmysql, mysql, mysqloo, and sqlite).
 
-Okay, so to get started, navigate to kragle/gamemode/_config_sv.lua
-See lines 6 - 14.
-To enable MySQL, change:`fw.config.dataStore = "text"` to `fw.config.dataStore = "sql"`
-Next, see lines 6 - 11, and input your correct database information.
-Restart your server.
+1. Okay, so to get started, navigate to kragle/gamemode/_config_sv.lua. See lines 6 - 14.
+2. Change:`fw.config.dataStore = "text"` to `fw.config.dataStore = "sql"`
+3. Next, see lines 6 - 11, and input your correct database information.
+4. Restart your server.
 
 The following tables will be created on the database: 
 `id INTEGER` - the row id 
