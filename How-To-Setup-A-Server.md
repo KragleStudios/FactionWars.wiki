@@ -13,4 +13,4 @@ Download the following addons and put them in your addons folder:
 
 Change the gamemode to kragle and set your map, and you are ready to go!
 
-##
+## Setting Up MySQL
